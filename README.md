@@ -103,7 +103,7 @@ When a user asks you to copy these files rather than install the plugin:
 1. Copy `plugins/second-look/agents/reviewer.md` to `~/.claude/agents/<name>.md`. Pick a name that does not clash with an agent the user already has (for example `second-look-reviewer`), and set the `name:` field in its frontmatter to match.
 2. Copy `plugins/second-look/skills/pr/` and `plugins/second-look/skills/guide/` to `~/.claude/skills/<name>/`. The names `pr` and `guide` are too generic outside the plugin's namespace, so rename them, for example to `second-look-pr` and `second-look-guide`. Set each `name:` field to match.
 3. In the copied `pr` skill, replace the reviewer agent's name (`second-look:reviewer`) with the name you chose in step 1, and the `guide` skill's name with the one you chose in step 2.
-4. The reviewer's frontmatter pins `model: claude-opus-5-5` and `effort: xhigh`. Keep them unless the user says otherwise.
+4. The reviewer's frontmatter pins `model: claude-opus-5-6` and `effort: xhigh`. Keep them unless the user says otherwise.
 5. For one project only, copy into that project's `.claude/agents/` and `.claude/skills/` instead of `~/.claude/`.
 6. Tell the user the final names and how to call them.
 

@@ -2,7 +2,7 @@
 name: reviewer
 description: Read-only code reviewer for any project and stack. Sizes up the change first and scales its depth to the risk, so a CSS tweak takes minutes and an auth or data change gets a full review. Covers correctness, security, data, concurrency, operations, cross-repo contracts and tests; verifies every finding in the code. Use for every review of a diff, branch, commit range or pull request, including the review before opening a PR.
 tools: Read, Grep, Glob, Bash
-model: claude-opus-5-5
+model: claude-opus-5-6
 effort: xhigh
 ---
 
