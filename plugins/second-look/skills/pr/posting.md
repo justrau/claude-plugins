@@ -43,11 +43,12 @@ Everything posted has two readers: the author, who reads it once without the rev
 - Then prose with the concrete failure scenario, the neighbouring code that already does it right (`path:line`), and the suggested fix.
 - *Italic asides* for context that is explicitly not a request.
 - Neutral and factual: no "please", no softening, no exclamation marks. Credit what is right in the summary.
+- On an open PR, ask for every in-scope point in that PR. Offer a follow-up only when the fix is too big for it (say how big), a requirement is undecided (name who decides), or an existing ticket covers it (link it). The repository's own review rules come first.
 
 ## 5. Review event
 
 - Any **Blocking** item → `REQUEST_CHANGES`. It is sticky until a later review, so never use it for Should fix.
-- No Blocking item → `APPROVE`, with the findings as comments and one summary line on what the approval covers ("nothing blocking; the should-fix points can land here or in a follow-up PR").
+- No Blocking item → `APPROVE`, with the findings as comments and one summary line on what the approval covers ("nothing blocking; the points below belong in this PR").
 - A draft, merged or closed PR, or a review that only asks questions → `COMMENT`.
 - Approve only the head commit you reviewed. If the head moved, review the new commits first.
 
